@@ -2,6 +2,10 @@
 
 An LLM-optimized Model Context Protocol (MCP) filesystem server with intelligent features designed for effective AI agent interaction.
 
+<a href="https://glama.ai/mcp/servers/@lofcz/mcp-filesystem-smart">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@lofcz/mcp-filesystem-smart/badge" alt="Smart Filesystem Server MCP server" />
+</a>
+
 ## Features
 
 ### 🚀 **Intelligent File Pagination**
@@ -315,4 +319,3 @@ MIT
 ## Credits
 
 Built on top of the Model Context Protocol (MCP) SDK and ripgrep.
-
